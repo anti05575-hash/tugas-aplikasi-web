@@ -1,0 +1,14 @@
+LOGO UNTUK KOP SURAT CETAK TILANG
+=================================
+Letakkan dua file gambar di folder ini dengan nama persis seperti berikut:
+
+  logo-polri.png     -> tampil di sebelah KIRI kop  (lambang Polri)
+  logo-papua.png     -> tampil di sebelah KANAN kop (logo Provinsi Papua)
+
+Format yang didukung: png, jpg, jpeg, svg, webp.
+Saran: gambar persegi/transparan, minimal 300 x 300 piksel.
+Sebelum file diletakkan, kop menampilkan kotak kosong bertuliskan "Logo Polri" / "Logo Papua"
+di layar (tidak ikut tercetak). Tidak perlu mengubah kode apa pun.
+
+Teks kop (nama instansi, alamat) bisa diubah di app/Config/Etilang.php
+pada bagian $instansi dan $alamatInstansi.

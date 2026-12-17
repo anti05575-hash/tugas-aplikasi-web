@@ -1,0 +1,24 @@
+{
+    "name": "etilang/sistem-manajemen-etilang",
+    "description": "E-TILANG - Sistem Manajemen Tilang Elektronik berbasis CodeIgniter 4",
+    "license": "MIT",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "ext-intl": "*",
+        "ext-mbstring": "*",
+        "ext-mysqli": "*",
+        "codeigniter4/framework": "^4.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Config\\": "app/Config/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    }
+}
